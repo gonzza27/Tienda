@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comic Store - Tu Tienda de Cómics y Mangas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1> COMIC STORE</h1>
+        <p>Los mejores títulos de Marvel, DC y Manga</p>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="catalogo">
+            <h2>Catálogo Disponible</h2>
+            <div id="grilla-comics" class="grilla-comics">
+                </div>
+        </section>
+
+        <aside class="carrito-lateral">
+            <h2>🛒 Tu Carrito</h2>
+            <div id="items-carrito" class="items-carrito">
+                <p class="carrito-vacio">El carrito está vacío.</p>
+            </div>
+            
+            <div class="totales-carrito">
+                <p>Subtotal: <span id="subtotal">$0.00</span></p>
+                <p class="descuento-texto">Descuento: <span id="descuento">-$0.00</span></p>
+                <hr>
+                <h3>Total a pagar: <span id="total-final">$0.00</span></h3>
+                <button id="btn-comprar" class="btn-comprar" onclick="finalizarCompra()">Finalizar Compra</button>
+            </div>
+        </aside>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
